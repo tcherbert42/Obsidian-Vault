@@ -41,12 +41,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Classes/Soft. & Sys. Sec/Testing-Maintenance.md",
+                "file": "SSL.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Testing-Maintenance"
+              "title": "SSL"
             }
           }
         ],
@@ -256,14 +256,16 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "1458c256fbfe3bf3",
+  "active": "07e3c6e7fc4c9c04",
   "lastOpenFiles": [
+    "Classes/Soft. & Sys. Sec/Testing-Maintenance.md",
+    "Untitled 1.canvas",
+    "Untitled.canvas",
     "csc_4200_5200_network_protocol_reference_guide.md",
     "SASS - Cross Site Scripting (XSS).md",
     "CSC 4200_5200 Network Protocol Reference Guide.md",
     "Unconfirmed 44971.crdownload",
     "Operating Systems - Day 5.md",
-    "Untitled 1.canvas",
     "Operating Systems - Exam 1 Review.md",
     "Homework - 2 OS.md",
     "LAB_1_SUBMISSION.md",
@@ -284,12 +286,9 @@
     "Cryptography - Day 10.md",
     "Classes/Computer Networks",
     "Cryptography - Day 11.md",
-    "Untitled.canvas",
     "Cryptography - Day 7.md",
     "Cryptography - Day 6.md",
     "Cryptography - Day 5.md",
-    "Cryptography - Day 4.md",
-    "Cryptography - Day 3.md",
     "Templates",
     "Research",
     "Reference Notes",
